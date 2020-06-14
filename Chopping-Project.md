@@ -6,7 +6,7 @@ In the case of an existing open market, when a seller sells and registers a prod
 
 Like the existing system, our team's system does not end with sellers registering sales and buyers registering purchases, but it is a system that combines community and has open market characteristics.
 
-For the above reasons, our team's project name is ****Chopping****, which combines shopping and community.
+For the above reasons, our team's project name is Chopping****, which combines shopping and community.
 
 I would like to explain specifically what it means to combine community.
 
