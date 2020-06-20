@@ -1,6 +1,7 @@
 # Sign up
 
-<img width="201" alt="sign up" src="https://user-images.githubusercontent.com/66165068/85119077-34c0b000-b25c-11ea-8bfb-c95af86a1752.png">
+<img width="186" alt="sign up" src="https://user-images.githubusercontent.com/66165068/85198346-e2969200-b322-11ea-8203-138c809971b6.png">
+
 
 This picture is the sign up screen of the app.
 
