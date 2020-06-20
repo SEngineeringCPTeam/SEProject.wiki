@@ -10,3 +10,5 @@ You can see the title, ID, and image of the article, and you can write a new one
 If you scroll down, you can see the text below, and if you search, you can see the text according to the search results.
 
 Categories are listed so that you can search for everything, and you can only see the titles and writers of the search.
+
+And if you look at the current pictures, there are two IDs, ysyha2 and ysyha, and if you write with two IDs, it will be stored and updated in the database and can be checked in other users.
