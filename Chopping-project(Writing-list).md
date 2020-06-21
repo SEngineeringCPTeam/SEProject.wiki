@@ -17,7 +17,7 @@ If you press the previous button at the bottom, you can see the text at the fron
 
 Press the next button and you can see the text at the back, and when you reach the last page, the phrase "This is the last page" appears.
 
-If you press the "CATEGORY" button at the bottom of the middle, you can choose whether you want to see all the text, just the text on the free bulletin board, or the text on the question and answer board, as in the last picture.
+If you press button at the bottom of the middle, you can choose whether you want to see all the text, just the text on the free bulletin board, or the text on the question and answer board, as in the last picture.
 
 And if you look at the current pictures, there are two IDs, ysyha2 and ysyha, and if you write with two IDs, it will be stored and updated in the database and can be checked in other users.
 
