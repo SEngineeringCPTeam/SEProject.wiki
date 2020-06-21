@@ -3,6 +3,7 @@
 <img width="186" alt="community list" src="https://user-images.githubusercontent.com/66165068/85222726-8b62f100-b3f8-11ea-8ea4-539c95abf37e.PNG">
 <img width="186" alt="category2" src="https://user-images.githubusercontent.com/66165068/85222727-8d2cb480-b3f8-11ea-8e64-c774d422c5a3.PNG">
 <img width="185" alt="category3" src="https://user-images.githubusercontent.com/66165068/85222728-8e5de180-b3f8-11ea-9bc4-0dec61588be9.PNG">
+<img width="184" alt="under button click" src="https://user-images.githubusercontent.com/66165068/85222861-4ab7a780-b3f9-11ea-8a56-ced48554fc22.PNG">
 
 After registering as in the post item menu, it will be located from the top in the order in which it was registered most recently.
 
