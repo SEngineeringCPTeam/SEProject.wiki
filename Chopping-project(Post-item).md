@@ -1,6 +1,6 @@
 # Post item
 
-<img width="545" alt="post item 2" src="https://user-images.githubusercontent.com/66165068/85915129-f3458b80-b87f-11ea-8f70-db7518258682.PNG">
+<img width="200" alt="post item 2" src="https://user-images.githubusercontent.com/66165068/85915949-ef693780-b886-11ea-9929-995c7f8eb471.PNG">
 <img width="187" alt="select image" src="https://user-images.githubusercontent.com/66165068/85200899-1b8c3200-b336-11ea-9def-e14efee2d9c3.PNG">
 
 The above picture is the screen you see when you try to write to the community.
